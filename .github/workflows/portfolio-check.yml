@@ -1,0 +1,28 @@
+name: Portfolio checks
+
+on:
+  push:
+    paths:
+      - 'portfolio/**'
+      - 'robots.txt'
+      - 'scripts/check_portfolio.py'
+      - '.github/workflows/portfolio-check.yml'
+  pull_request:
+    paths:
+      - 'portfolio/**'
+      - 'robots.txt'
+      - 'scripts/check_portfolio.py'
+      - '.github/workflows/portfolio-check.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out site source
+        uses: actions/checkout@v4
+      - name: Validate bilingual pages and links
+        run: python3 -B scripts/check_portfolio.py
