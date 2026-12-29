@@ -1,5 +1,13 @@
 # Portfolio changelog / Portföy değişiklik günlüğü
 
+## 1.1 — 2026-12-29
+
+### English
+- Added Artısan Halıcılık, a live corporate website built with Astro and Tailwind CSS, to the portfolio, bilingual resumes, and engineering case studies. Linked to the production domain rather than private source code.
+
+### Türkçe
+- Astro ve Tailwind CSS ile geliştirilen yayındaki Artısan Halıcılık kurumsal web sitesi, portföye, iki dilli özgeçmişlere ve mühendislik vaka çalışmalarına eklendi. Özel kaynak kod yerine canlı siteye bağlantı verildi.
+
 ## 1.0 — 2026-12-29
 
 ### English
