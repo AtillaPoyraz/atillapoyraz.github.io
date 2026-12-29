@@ -1,5 +1,10 @@
 # Portfolio changelog / Portföy değişiklik günlüğü
 
+## 1.2 — 2026-12-29
+
+- Added the verified 2023 undergraduate Unity/C# capstone to the bilingual academic section, resumes and GitHub profile. Aligned skills with implemented web, data and game-development work; recorded iTEP B2 and the approved Artısan reference.
+- 2023 tarihli doğrulanmış Unity/C# lisans bitirme projesi iki dilli akademik bölüme, özgeçmişlere ve GitHub profiline eklendi. Gerçek web, veri ve oyun geliştirme becerileri uyumlu hâle getirildi; iTEP B2 ve onaylı Artısan referansı kayda alındı.
+
 ## 1.1 — 2026-12-29
 
 ### English
