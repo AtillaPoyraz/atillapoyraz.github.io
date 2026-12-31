@@ -1,5 +1,12 @@
 # Portfolio changelog / Portföy değişiklik günlüğü
 
+## 2026-12-31 — Development update / Geliştirme güncellemesi
+
+- Updated CadetReady and AltcoinHunter's bilingual engineering showcases and development logs; documented the 14-exercise psychometric center and funding/storage qualification milestones, distinguishing development from release or operational approval.
+- Standardized the public project name to AltcoinHunter across the profile, site, resumes and case studies. V7 remains an internal iteration designation.
+- CadetReady ve AltcoinHunter'ın iki dilli mühendislik vitrinleri ve geliştirme günlükleri güncellendi; 14 egzersizli psikoteknik merkez ve funding/depolama doğrulaması, geliştirme durumuyla yayın/operasyon onayı ayrı belirtilerek belgelendi.
+- Profil, site, özgeçmiş ve vaka çalışmalarında public proje adı AltcoinHunter olarak standartlaştırıldı. V7 iç geliştirme iterasyonu olarak kaldı.
+
 ## 1.2 — 2026-12-29
 
 - Added the verified 2023 undergraduate Unity/C# capstone to the bilingual academic section, resumes and GitHub profile. Aligned skills with implemented web, data and game-development work; recorded iTEP B2 and the approved Artısan reference.
