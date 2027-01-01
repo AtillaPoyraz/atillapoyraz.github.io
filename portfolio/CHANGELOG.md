@@ -1,5 +1,10 @@
 # Portfolio changelog / Portföy değişiklik günlüğü
 
+## 2027-01-01 — 30 Seconds Ahead end-of-day milestone / Gün sonu kilometre taşı
+
+- Documented event-driven CRT glitch feedback and state-change detection across the bilingual showcase, development journals and game engineering case study.
+- Olay tabanlı CRT glitch geri bildirimi ve durum değişikliği algılama, iki dilli vitrin, geliştirme günlükleri ve oyun mühendisliği vaka çalışmasında belgelendi.
+
 ## 2027-01-01 — 30 Seconds Ahead interaction and presentation / Etkileşim ve görsel sunum
 
 - Updated both showcases, development journals and the game case study with door-lock controls, CRT overlays, analog visual effects and new environmental materials. The game remains a prototype.
