@@ -1,5 +1,10 @@
 # Portfolio changelog / Portföy değişiklik günlüğü
 
+## 2027-01-01 — 30 Seconds Ahead development update / Geliştirme güncellemesi
+
+- Updated the bilingual showcase, development journals and game engineering case study with animated security doors, environmental interaction and visual synchronization; the prototype remains in development.
+- Animasyonlu güvenlik kapıları, çevresel etkileşim ve görsel senkronizasyon için iki dilli vitrin, geliştirme günlükleri ve oyun mühendisliği vaka çalışması güncellendi; prototip geliştirme aşamasındadır.
+
 ## 2026-12-31 — Development update / Geliştirme güncellemesi
 
 - Updated CadetReady and AltcoinHunter's bilingual engineering showcases and development logs; documented the 14-exercise psychometric center and funding/storage qualification milestones, distinguishing development from release or operational approval.
