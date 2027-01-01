@@ -1,5 +1,10 @@
 # Portfolio changelog / Portföy değişiklik günlüğü
 
+## 2027-01-01 — CadetReady 2.0 release candidate / Yayın adayı
+
+- Extended the bilingual showcase and development journals with the 2.0 release candidate, personalized training, analytics, seven-stage assessment, membership and release validation scope. Store approval remains unverified.
+- İki dilli vitrin ve geliştirme günlükleri 2.0 yayın adayı, kişiselleştirilmiş eğitim, analiz, yedi aşamalı değerlendirme, üyelik ve yayın doğrulaması kapsamıyla genişletildi. Mağaza onayı henüz doğrulanmadı.
+
 ## 2027-01-01 — 30 Seconds Ahead development update / Geliştirme güncellemesi
 
 - Updated the bilingual showcase, development journals and game engineering case study with animated security doors, environmental interaction and visual synchronization; the prototype remains in development.
