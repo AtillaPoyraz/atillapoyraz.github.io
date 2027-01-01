@@ -1,5 +1,10 @@
 # Portfolio changelog / Portföy değişiklik günlüğü
 
+## 2027-01-01 — 30 Seconds Ahead interaction and presentation / Etkileşim ve görsel sunum
+
+- Updated both showcases, development journals and the game case study with door-lock controls, CRT overlays, analog visual effects and new environmental materials. The game remains a prototype.
+- İki dilli vitrinler, geliştirme günlükleri ve oyun vaka çalışması kapı kilidi kontrolleri, CRT arayüz katmanı, analog efektler ve yeni çevresel materyallerle güncellendi. Oyun prototip aşamasındadır.
+
 ## 2027-01-01 — CadetReady 2.0 release candidate / Yayın adayı
 
 - Extended the bilingual showcase and development journals with the 2.0 release candidate, personalized training, analytics, seven-stage assessment, membership and release validation scope. Store approval remains unverified.
